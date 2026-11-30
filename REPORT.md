@@ -5,17 +5,9 @@
 
 Uncertain items are awaiting review in PR #67.
 
-## New this run
-
-- [ANALISIS HUBUNGAN PROGRAM STUDI TERHADAP TINGKAT KEPUASAN LAYANAN ADMINISTRASI MENGGUNAKAN UJI CHI-SQUARE BERBASIS PYTHON](https://doi.org/10.56459/86q7mv85) (paper, uses)
-- [JusteRaimbault/TransportationEquilibrium](https://github.com/JusteRaimbault/TransportationEquilibrium) (repo, uses)
-- [hrbrmstr/weekly-dmarc-grabber](https://github.com/hrbrmstr/weekly-dmarc-grabber) (repo, uses)
-- [JusteRaimbault/RealEstate](https://github.com/JusteRaimbault/RealEstate) (repo, uses)
-- [Geographie-cites/cybergeo20](https://github.com/Geographie-cites/cybergeo20) (repo, uses)
-
 ## Papers that use it without citing it
 
-- [Co-expression Patterns between ATN1 and ATXN2 Coincide with Brain Regions Affected in Huntington's Disease.](https://doi.org/10.3389/fnmol.2017.00399) — Keo A, Aziz NA, Dzyubachyk O, van der Grond J, van Roon-Mom WMC, Lelieveldt BPF, Reinders MJT, Mahfouz A.  
+- [Co-expression Patterns between ATN1 and ATXN2 Coincide with Brain Regions Affected in Huntington’s Disease](https://doi.org/10.3389/fnmol.2017.00399) — Arlin Keo, N. Ahmad Aziz, Oleh Dzyubachyk  
   _full text, section “Network Analysis” (2 mentions)_  
   > The polyQ gene network for the HD-associated region was visualized using Gephi ( Bastian et al., 2009 ) and the rgexf 2 R package. In the network, nodes represents polyQ genes (each with a unique color) as well as genes co-expressed with p…
 - [Insular threat associations within taxa worldwide](https://doi.org/10.1038/s41598-018-24733-0) — Camille Leclerc, Franck Courchamp, Céline Bellard  
@@ -26,7 +18,7 @@ Uncertain items are awaiting review in PR #67.
   > pheatmap https://rdrr.io/cran/pheatmap/ RRID: SCR_016418 Software and algorithms rgexf https://gvegayon.github.io/rgexf
 - [¿Comunicación ofensiva y de odio o desinformación programada? Un análisis de las características y discurso del evento conspiranoico #ExposeBillGates](https://doi.org/10.7238/idp.v0i37.397192) — Jesús C. Aguerri, Fernando Miró Llinares  
   _reported by openalex; no open-access full text found to excerpt_
-- [Desmosomal connectomics of all somatic muscles in an annelid larva.](https://doi.org/10.7554/elife.71231) — Jasek S, Verasztó C, Brodrick E, Shahidi R, Kazimiers T, Kerbl A, Jékely G.  
+- [Desmosomal connectomics of all somatic muscles in an annelid larva](https://doi.org/10.7554/elife.71231) — Sanja Jasek, Csaba Verasztó, Emelie Brodrick  
   _full text, section “Network analyses” (2 mentions)_  
   > For force-field-based clustering, we exported the graph in gexf format with rgexf::igraph.to.gexf and imported it into Gephi 0.9. Force-field clustering was carried out with the Force Atlas tool in Gephi (0.9.2) The inertia was set to 0.1,…
 - [Social network analysis reveals the failure of between-farm movement restrictions to reduce Salmonella transmission](https://doi.org/10.3168/jds.2023-24554) — Beate Conrady, Elma Dervić, Peter Klimek  
