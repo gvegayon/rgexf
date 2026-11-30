@@ -9,9 +9,29 @@ Delete a record from `data/review/pending.jsonl` to reject it, then merge to acc
 
 _No excerpt available: nothing in the open text to show._
 
+## [Skill-based Team Formation in Software Ecosystems](https://openalex.org/W7239469819)
+- id `99e9494bde5b` · paper · openalex · class **mentions** · cites package: unknown · confidence 0.45
+- **Found in:** reported by openalex; the work has no DOI, so no excerpt could be fetched ([open](https://openalex.org/W7239469819))
+- full-text search reports the term; no excerpt available
+
+_No excerpt available: nothing in the open text to show._
+
+## [Mapping cultural ecosystem services 2.0 – Potential and shortcomings from unlabeled crowd sourced images](https://doi.org/10.1016/j.ecolind.2018.08.035)
+- id `85e8f4c60acc` · paper · openalex · class **mentions** · cites package: no · confidence 0.45
+- full-text search reports the term; no excerpt available
+
+_No excerpt available: nothing in the open text to show._
+
 ## [A Population of Navigator Neurons Is Essential for Olfactory Map Formation during the Critical Period](https://doi.org/10.1016/j.neuron.2018.09.051)
 - id `43d3b17304dc` · paper · openalex · class **mentions** · cites package: no · confidence 0.45
 - **Found in:** reported by openalex; no open-access full text found to excerpt ([open](https://doi.org/10.1016/j.neuron.2018.09.051))
+- full-text search reports the term; no excerpt available
+
+_No excerpt available: nothing in the open text to show._
+
+## [Biodiversité endémique insulaire face aux changements globaux : état des lieux dans un contexte de conservation](https://doi.org/10.70675/b904df63z6b64z4ee8za1beze28092d9379f)
+- id `ace4fb3ca304` · paper · openalex · class **mentions** · cites package: no · confidence 0.45
+- **Found in:** reported by openalex; no open-access full text found to excerpt ([open](https://doi.org/10.70675/b904df63z6b64z4ee8za1beze28092d9379f))
 - full-text search reports the term; no excerpt available
 
 _No excerpt available: nothing in the open text to show._
@@ -26,6 +46,13 @@ _No excerpt available: nothing in the open text to show._
 ## [Creació d’una interfície gràfica d’usuari entre InterMineR i Cytoscape per fer que les bases de dades siguin FAIR](https://openalex.org/W7112467795)
 - id `9df71f64f4fa` · paper · openalex · class **mentions** · cites package: unknown · confidence 0.45
 - **Found in:** reported by openalex; the work has no DOI, so no excerpt could be fetched ([open](https://openalex.org/W7112467795))
+- full-text search reports the term; no excerpt available
+
+_No excerpt available: nothing in the open text to show._
+
+## [Antidepressant usage is associated with alterations in gut microbiota diversity and abundance in Parkinson’s Disease patients](https://doi.org/10.14288/ujemiplus.v8.203827)
+- id `c0d793345873` · paper · openalex · class **mentions** · cites package: unknown · confidence 0.45
+- **Found in:** reported by openalex; no open-access full text found to excerpt ([open](https://doi.org/10.14288/ujemiplus.v8.203827))
 - full-text search reports the term; no excerpt available
 
 _No excerpt available: nothing in the open text to show._
